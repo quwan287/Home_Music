@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gradient background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#641168"
+                android:endColor="#2575FC"
+                android:angle="45"/>
+        </shape>
+    </item>
+
+    <!-- Wave layer 1 - Furthest back -->
+    <item
+        android:top="60dp"
+        android:right="-200dp">
+        <shape android:shape="oval">
+            <solid android:color="#20FFFFFF" />
+            <size android:width="600dp" android:height="300dp" />
+        </shape>
+    </item>
+
+<!--    &lt;!&ndash; Wave layer 2 - Middle &ndash;&gt;-->
+<!--    <item-->
+<!--        android:top="80dp"-->
+<!--        android:right="-150dp">-->
+<!--        <shape android:shape="oval">-->
+<!--            <solid android:color="#30FFFFFF" />-->
+<!--            <size android:width="500dp" android:height="250dp" />-->
+<!--        </shape>-->
+<!--    </item>-->
+
+<!--    &lt;!&ndash; Wave layer 3 - Front &ndash;&gt;-->
+<!--    <item-->
+<!--        android:top="100dp"-->
+<!--        android:right="-100dp">-->
+<!--        <shape android:shape="oval">-->
+<!--            <solid android:color="#40FFFFFF" />-->
+<!--            <size android:width="400dp" android:height="200dp" />-->
+<!--        </shape>-->
+<!--    </item>-->
+
+<!--    &lt;!&ndash; Additional small wave for detail &ndash;&gt;-->
+<!--    <item-->
+<!--        android:top="40dp"-->
+<!--        android:right="-80dp">-->
+<!--        <shape android:shape="oval">-->
+<!--            <solid android:color="#15FFFFFF" />-->
+<!--            <size android:width="300dp" android:height="150dp" />-->
+<!--        </shape>-->
+<!--    </item>-->
+
+</layer-list>
