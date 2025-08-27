@@ -5,17 +5,25 @@
     android:layout_height="match_parent"
     android:background="@color/card_background">
 
-    <!-- Header with gradient background and full wave -->
+    <!-- Header with gradient background -->
     <FrameLayout
         android:id="@+id/headerLayout"
         android:layout_width="match_parent"
-        android:layout_height="200dp">
+        android:layout_height="220dp">
 
         <!-- Gradient background -->
         <View
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="@drawable/bg_toolbar_gradient" />
+            android:background="@drawable/wave_pattern_gradient" />
+
+        <!-- Full screen wave overlay -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/wave_pattern"
+            android:scaleType="fitXY"
+            android:contentDescription="Wave background" />
 
         <!-- Toolbar on top -->
         <androidx.appcompat.widget.Toolbar
@@ -67,7 +75,7 @@
     <androidx.core.widget.NestedScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_marginTop="140dp"
+        android:layout_marginTop="160dp"
         android:layout_marginBottom="56dp"
         android:padding="16dp"
         android:clipToPadding="false"
